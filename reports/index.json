@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-213145-w9k2",
+      "title": "Casandra Hunmer",
+      "commanders": [
+        "Casandra Hunmer"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-11-30T03:31:45.000Z",
+      "dateEnd": "2026-11-30T04:40:41.849Z",
+      "dateLabel": "11/29/2026, 9:31:45 PM - 11/29/2026, 10:40:41 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261129-213145-w9k2",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 7,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261129-203554-vvtv",
       "title": "T R I N I T Y",
       "commanders": [
