@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-203554-vvtv",
+      "title": "T R I N I T Y",
+      "commanders": [
+        "T R I N I T Y"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-11-30T02:35:54.000Z",
+      "dateEnd": "2026-11-30T03:12:20.290Z",
+      "dateLabel": "11/29/2026, 8:35:54 PM - 11/29/2026, 9:12:20 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261129-203554-vvtv",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 7,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 19
+      }
+    },
+    {
       "id": "20261127-201022-keel",
       "title": "Davidsito",
       "commanders": [
