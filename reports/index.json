@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-191545-6rv4",
+      "title": "Trippy Dripp",
+      "commanders": [
+        "Trippy Dripp"
+      ],
+      "guild": {
+        "id": "CC77FE9D-19D0-EA11-81A8-A25FC8B1A2FE",
+        "name": "Angelic Guardian Order",
+        "tag": "AURA"
+      },
+      "dateStart": "2026-12-02T01:15:45.000Z",
+      "dateEnd": "2026-12-02T02:49:35.143Z",
+      "dateLabel": "12/1/2026, 7:15:45 PM - 12/1/2026, 8:49:35 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261201-191545-6rv4",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 53
+      }
+    },
+    {
       "id": "20261129-213145-w9k2",
       "title": "Casandra Hunmer",
       "commanders": [
