@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261202-191544-umiz",
+      "title": "Dynamite Funbags",
+      "commanders": [
+        "Dynamite Funbags"
+      ],
+      "guild": {
+        "id": "A8FD5C4C-1602-4F24-8246-7B2DB1497E34",
+        "name": "Adventures In The Myst",
+        "tag": "Myst"
+      },
+      "dateStart": "2026-12-03T01:15:44.000Z",
+      "dateEnd": "2026-12-03T02:13:23.508Z",
+      "dateLabel": "12/2/2026, 7:15:44 PM - 12/2/2026, 8:13:23 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261202-191544-umiz",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261201-210006-shge",
       "title": "Casandra Hunmer",
       "commanders": [
