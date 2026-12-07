@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261206-203521-7rht",
+      "title": "Veyra Wolfe",
+      "commanders": [
+        "Veyra Wolfe"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-07T02:35:21.000Z",
+      "dateEnd": "2026-12-07T03:40:32.955Z",
+      "dateLabel": "12/6/2026, 8:35:21 PM - 12/6/2026, 9:40:32 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261206-203521-7rht",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 9,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 3,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 7,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261206-190133-g1t3",
       "title": "Fenix Twinblade",
       "commanders": [
