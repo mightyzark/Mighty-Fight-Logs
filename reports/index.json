@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261206-190133-g1t3",
+      "title": "Fenix Twinblade",
+      "commanders": [
+        "Fenix Twinblade"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-07T01:01:33.000Z",
+      "dateEnd": "2026-12-07T02:08:52.075Z",
+      "dateLabel": "12/6/2026, 7:01:33 PM - 12/6/2026, 8:08:52 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261206-190133-g1t3",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261205-180033-b51e",
       "title": "Tyorlin",
       "commanders": [
