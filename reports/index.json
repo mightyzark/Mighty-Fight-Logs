@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261210-184217-2b0e",
+      "title": "Pretty Humner",
+      "commanders": [
+        "Pretty Humner"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-11T00:42:17.000Z",
+      "dateEnd": "2026-12-11T01:32:46.851Z",
+      "dateLabel": "12/10/2026, 6:42:17 PM - 12/10/2026, 7:32:46 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261210-184217-2b0e",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.6578947368421053,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 24,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 1,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 30
+      }
+    },
+    {
       "id": "20261210-125034-4da3",
       "title": "Heal For Ur Heart, Vodral",
       "commanders": [
