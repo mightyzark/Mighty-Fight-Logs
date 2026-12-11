@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261210-125034-4da3",
+      "title": "Heal For Ur Heart, Vodral",
+      "commanders": [
+        "Heal For Ur Heart",
+        "Vodral"
+      ],
+      "guild": {
+        "id": "41520873-3932-EF11-8465-02315AB41281",
+        "name": "Elementalists With No Stun",
+        "tag": "ELES"
+      },
+      "dateStart": "2026-12-10T18:50:34.000Z",
+      "dateEnd": "2026-12-10T21:38:06.157Z",
+      "dateLabel": "12/10/2026, 12:50:34 PM - 12/10/2026, 3:38:06 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261210-125034-4da3",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.14285714285714285,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 3,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261207-193300-gkae",
       "title": "Lumpia Humner",
       "commanders": [
