@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261211-212332-5upk",
+      "title": "Legendarycharmander",
+      "commanders": [
+        "Legendarycharmander"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-12T03:23:32.000Z",
+      "dateEnd": "2026-12-12T03:55:36.076Z",
+      "dateLabel": "12/11/2026, 9:23:32 PM - 12/11/2026, 9:55:36 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261211-212332-5upk",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 41,
+        "avgEnemySize": 63
+      }
+    },
+    {
       "id": "20261211-185556-bju4",
       "title": "Speedbumps Happen",
       "commanders": [
