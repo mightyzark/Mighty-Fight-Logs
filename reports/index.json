@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261211-185556-oirt",
+      "title": "Speedbumps Happen",
+      "commanders": [
+        "Speedbumps Happen"
+      ],
+      "guild": {
+        "id": "CB6AFC44-B3D0-F011-BB22-12A0968B4CAD",
+        "name": "Mostly The Usual Suspects",
+        "tag": "SUS"
+      },
+      "dateStart": "2026-12-12T00:55:56.000Z",
+      "dateEnd": "2026-12-12T01:36:24.565Z",
+      "dateLabel": "12/11/2026, 6:55:56 PM - 12/11/2026, 7:36:24 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261211-185556-oirt",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261210-184217-2b0e",
       "title": "Pretty Humner",
       "commanders": [
