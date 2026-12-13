@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261213-155710-gisx",
+      "title": "Chat Killz",
+      "commanders": [
+        "Chat Killz"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-13T21:57:10.000Z",
+      "dateEnd": "2026-12-13T23:02:33.960Z",
+      "dateLabel": "12/13/2026, 3:57:10 PM - 12/13/2026, 5:02:33 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261213-155710-gisx",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.13333333333333333,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 2,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261211-212332-5upk",
       "title": "Legendarycharmander",
       "commanders": [
