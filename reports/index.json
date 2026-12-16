@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261215-194241-opkc",
+      "title": "Devona Wartora",
+      "commanders": [
+        "Devona Wartora"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-16T01:42:41.000Z",
+      "dateEnd": "2026-12-16T02:47:16.266Z",
+      "dateLabel": "12/15/2026, 7:42:41 PM - 12/15/2026, 8:47:16 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261215-194241-opkc",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 37,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 30
+      }
+    },
+    {
       "id": "20261214-180202-tuff",
       "title": "Lumpia Humner, Pretty Humner",
       "commanders": [
