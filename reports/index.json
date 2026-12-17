@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261216-190436-px8z",
+      "title": "Draken Krüger",
+      "commanders": [
+        "Draken Krüger"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-17T01:04:36.000Z",
+      "dateEnd": "2026-12-17T02:04:45.289Z",
+      "dateLabel": "12/16/2026, 7:04:36 PM - 12/16/2026, 8:04:45 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261216-190436-px8z",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 35,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261216-140847-ohwv",
       "title": "Vodral",
       "commanders": [
