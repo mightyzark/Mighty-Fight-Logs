@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-180835-mi6x",
+      "title": "Nemesis Kingg",
+      "commanders": [
+        "Nemesis Kingg"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-18T00:08:35.000Z",
+      "dateEnd": "2026-12-18T01:17:50.334Z",
+      "dateLabel": "12/17/2026, 6:08:35 PM - 12/17/2026, 7:17:50 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261217-180835-mi6x",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 35,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20261216-210709-q7hu",
       "title": "Pretty Humner",
       "commanders": [
