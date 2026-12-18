@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-200141-wr56",
+      "title": "Pretty Humner",
+      "commanders": [
+        "Pretty Humner"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-18T02:01:41.000Z",
+      "dateEnd": "2026-12-18T02:55:40.346Z",
+      "dateLabel": "12/17/2026, 8:01:41 PM - 12/17/2026, 8:55:40 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261217-200141-wr56",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 18,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261217-180835-mi6x",
       "title": "Nemesis Kingg",
       "commanders": [
