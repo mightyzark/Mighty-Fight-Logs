@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-160731-pnxd",
+      "title": "Genmcgirther",
+      "commanders": [
+        "Genmcgirther"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-17T22:07:31.000Z",
+      "dateEnd": "2026-12-17T23:53:32.695Z",
+      "dateLabel": "12/17/2026, 4:07:31 PM - 12/17/2026, 5:53:32 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261217-160731-pnxd",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 22
+      }
+    },
+    {
       "id": "20261217-200141-wr56",
       "title": "Pretty Humner",
       "commanders": [
