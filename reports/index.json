@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261218-172724-fmx5",
+      "title": "Genmcgirther, I M A U L I",
+      "commanders": [
+        "Genmcgirther",
+        "I M A U L I"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-18T23:27:24.000Z",
+      "dateEnd": "2026-12-19T00:21:14.734Z",
+      "dateLabel": "12/18/2026, 5:27:24 PM - 12/18/2026, 6:21:14 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261218-172724-fmx5",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 14,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261217-160731-pnxd",
       "title": "Genmcgirther",
       "commanders": [
