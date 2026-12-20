@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261219-212203-21vs",
+      "title": "Genmcgirther, Veyra Wolfe",
+      "commanders": [
+        "Genmcgirther",
+        "Veyra Wolfe"
+      ],
+      "guild": {
+        "id": "9558AD80-3E4C-EF11-8465-02315AB41281",
+        "name": "We Are Nice Guild",
+        "tag": "wang"
+      },
+      "dateStart": "2026-12-20T03:22:03.000Z",
+      "dateEnd": "2026-12-20T04:54:28.839Z",
+      "dateLabel": "12/19/2026, 9:22:03 PM - 12/19/2026, 10:54:28 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261219-212203-21vs",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261219-105452-ufvd",
       "title": "Tink Dynamo",
       "commanders": [
