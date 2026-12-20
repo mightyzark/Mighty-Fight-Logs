@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261219-105452-4p8k",
+      "title": "Tink Dynamo",
+      "commanders": [
+        "Tink Dynamo"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-19T16:54:52.000Z",
+      "dateEnd": "2026-12-19T17:25:35.550Z",
+      "dateLabel": "12/19/2026, 10:54:52 AM - 12/19/2026, 11:25:35 AM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261219-105452-4p8k",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.015037593984962405,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 131,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 2,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261218-201226-nmu2",
       "title": "Fenix Twinblade",
       "commanders": [
