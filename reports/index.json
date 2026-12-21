@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-191312-yuqx",
+      "title": "Fenix Twinblade",
+      "commanders": [
+        "Fenix Twinblade"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-21T01:13:12.000Z",
+      "dateEnd": "2026-12-21T01:59:00.706Z",
+      "dateLabel": "12/20/2026, 7:13:12 PM - 12/20/2026, 7:59:00 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261220-191312-yuqx",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 9,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 40,
+        "avgEnemySize": 58
+      }
+    },
+    {
       "id": "20261219-212203-21vs",
       "title": "Genmcgirther, Veyra Wolfe",
       "commanders": [
