@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261221-181022-e8us",
+      "title": "Nemesis Kingg",
+      "commanders": [
+        "Nemesis Kingg"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-22T00:10:22.000Z",
+      "dateEnd": "2026-12-22T01:09:45.032Z",
+      "dateLabel": "12/21/2026, 6:10:22 PM - 12/21/2026, 7:09:45 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261221-181022-e8us",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.03125,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 1,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 35,
+        "avgEnemySize": 30
+      }
+    },
+    {
       "id": "20261220-191312-yuqx",
       "title": "Fenix Twinblade",
       "commanders": [
