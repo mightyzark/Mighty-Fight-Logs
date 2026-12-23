@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261222-175807-p5gq",
+      "title": "Fenix Twinblade",
+      "commanders": [
+        "Fenix Twinblade"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-22T23:58:07.000Z",
+      "dateEnd": "2026-12-23T01:07:45.842Z",
+      "dateLabel": "12/22/2026, 5:58:07 PM - 12/22/2026, 7:07:45 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261222-175807-p5gq",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.07692307692307693,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 1,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261221-200056-jhj9",
       "title": "Pretty Humner",
       "commanders": [
