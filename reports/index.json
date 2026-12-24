@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261223-180619-tx44",
+      "title": "Kumiiyoo",
+      "commanders": [
+        "Kumiiyoo"
+      ],
+      "guild": {
+        "id": "61F66972-E9BE-437C-AB71-BBFD23AA7AC2",
+        "name": "Tyrian Misfits",
+        "tag": "TM"
+      },
+      "dateStart": "2026-12-24T00:06:19.000Z",
+      "dateEnd": "2026-12-24T00:59:24.037Z",
+      "dateLabel": "12/23/2026, 6:06:19 PM - 12/23/2026, 6:59:24 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261223-180619-tx44",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 32,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 35,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261222-203038-hctz",
       "title": "Draken Krüger",
       "commanders": [
