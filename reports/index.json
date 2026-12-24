@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261223-202309-c9lr",
+      "title": "Draken Krüger",
+      "commanders": [
+        "Draken Krüger"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-24T02:23:09.000Z",
+      "dateEnd": "2026-12-24T02:49:17.339Z",
+      "dateLabel": "12/23/2026, 8:23:09 PM - 12/23/2026, 8:49:17 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261223-202309-c9lr",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 19,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 56
+      }
+    },
+    {
       "id": "20261223-180619-tx44",
       "title": "Kumiiyoo",
       "commanders": [
