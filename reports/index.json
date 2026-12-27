@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261226-163030-aq44",
+      "title": "Genmcgirther",
+      "commanders": [
+        "Genmcgirther"
+      ],
+      "guild": {
+        "id": "719B92A7-8668-E811-81A9-DC92C488388A",
+        "name": "Lag Is For Everyone",
+        "tag": "LIFE"
+      },
+      "dateStart": "2026-12-26T22:30:30.000Z",
+      "dateEnd": "2026-12-26T23:33:30.040Z",
+      "dateLabel": "12/26/2026, 4:30:30 PM - 12/26/2026, 5:33:30 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261226-163030-aq44",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.7368421052631579,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 14,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261223-202309-c9lr",
       "title": "Draken Krüger",
       "commanders": [
