@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261228-173546-72wt",
+      "title": "Lumpia Humner, Pretty Humner",
+      "commanders": [
+        "Lumpia Humner",
+        "Pretty Humner"
+      ],
+      "guild": {
+        "id": "1542485F-68C6-EC11-81A9-8FB5CFBE7766",
+        "name": "Rule Xero Gaming",
+        "tag": "RXG"
+      },
+      "dateStart": "2026-12-28T23:35:46.000Z",
+      "dateEnd": "2026-12-29T02:22:31.324Z",
+      "dateLabel": "12/28/2026, 5:35:46 PM - 12/28/2026, 8:22:31 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20261228-173546-72wt",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 0.3055555555555556,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 25,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 7,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 4,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261226-212918-x53a",
       "title": "Lumpia Humner",
       "commanders": [
