@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20270101-135906-lsu7",
+      "title": "Seth Jammer",
+      "commanders": [
+        "Seth Jammer"
+      ],
+      "guild": {
+        "id": "D15047FD-2FA8-EF11-81AB-F50023EE1BF3",
+        "name": "K S C Legionaires",
+        "tag": "KSC"
+      },
+      "dateStart": "2027-01-01T19:59:06.000Z",
+      "dateEnd": "2027-01-01T20:53:15.656Z",
+      "dateLabel": "1/1/2027, 1:59:06 PM - 1/1/2027, 2:53:15 PM",
+      "url": "https://mightyzark.github.io/Mighty-Fight-Logs/?report=20270101-135906-lsu7",
+      "publishedBy": "mightyzark",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 12,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 9
+      }
+    },
+    {
       "id": "20261230-131018-y4o8",
       "title": "Maria Humner",
       "commanders": [
